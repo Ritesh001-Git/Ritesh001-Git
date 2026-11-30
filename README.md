@@ -207,9 +207,9 @@ Sharpening problem-solving skills on LeetCode and GeeksforGeeks.
   <a href="https://www.apple.com/macos/" target="_blank">
     <img src="https://img.shields.io/badge/macOS-d5d5d5?style=for-the-badge&logo=apple&logoColor=0A0209" alt="macOS" />
   </a>
-  <a href="https://www.apple.com/macos/" target="_blank">
-    <img src="https://img.shields.io/badge/macOS-d5d5d5?style=for-the-badge&logo=apple&logoColor=0A0209" alt="macOS" />
-  </a>
+  <a href="https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux" target="_blank">
+    <img src="https://img.shields.io/badge/Red%20Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white" alt="Red Hat" />
+</a>
 </p>
 
 <p align="center">
