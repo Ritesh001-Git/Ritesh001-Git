@@ -223,9 +223,6 @@ Sharpening problem-solving skills on LeetCode and GeeksforGeeks.
   <a href="https://www.hackerrank.com/profile/riteshswain1973" target="_blank">
     <img src="https://img.shields.io/badge/HackerRank-d5d5d5?style=for-the-badge&logo=hackerrank&logoColor=0A0209" alt="HackerRank" />
   </a>
-  <a href="https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux" target="_blank">
-    <img src="https://img.shields.io/badge/RHEL-EE0000?style=for-the-badge&logo=redhat&logoColor=white" alt="RHEL" />
-</a>
 </p>
 
 
