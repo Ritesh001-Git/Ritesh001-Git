@@ -207,6 +207,9 @@ Sharpening problem-solving skills on LeetCode and GeeksforGeeks.
   <a href="https://www.apple.com/macos/" target="_blank">
     <img src="https://img.shields.io/badge/macOS-d5d5d5?style=for-the-badge&logo=apple&logoColor=0A0209" alt="macOS" />
   </a>
+  <a href="https://www.apple.com/macos/" target="_blank">
+    <img src="https://img.shields.io/badge/macOS-d5d5d5?style=for-the-badge&logo=apple&logoColor=0A0209" alt="macOS" />
+  </a>
 </p>
 
 <p align="center">
