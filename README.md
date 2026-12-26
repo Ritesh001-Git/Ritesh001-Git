@@ -498,14 +498,14 @@ Collection of Bash scripting examples used to automate system administration and
 
 <tr>
 <td>
-<a href="https://github.com/Ritesh001-Git/Shell-Script-For-Devops">
+<a href="https://github.com/Ritesh001-Git/argocd-in-one-shot.git">
 <span style="color:#D8D8D8; font-weight:700; text-shadow:0 0 4px #444;">
 Argo CD
 </span>
 </a>
 </td>
 <td style="color:#A8A8A8;">
-Collection of Bash scripting examples used to automate system administration and DevOps tasks such as file management, log analysis, process monitoring, and deployment automation.
+An all-in-one Argo CD guide with concepts, installation, configuration, and practical examples for automating Kubernetes deployments using GitOps.
 </td>
 </tr>
 
