@@ -500,7 +500,7 @@ Collection of Bash scripting examples used to automate system administration and
 <td>
 <a href="https://github.com/Ritesh001-Git/Shell-Script-For-Devops">
 <span style="color:#D8D8D8; font-weight:700; text-shadow:0 0 4px #444;">
-Shell Scripting
+Argo CD
 </span>
 </a>
 </td>
