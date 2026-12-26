@@ -498,6 +498,19 @@ Collection of Bash scripting examples used to automate system administration and
 
 <tr>
 <td>
+<a href="https://github.com/Ritesh001-Git/Shell-Script-For-Devops">
+<span style="color:#D8D8D8; font-weight:700; text-shadow:0 0 4px #444;">
+Shell Scripting
+</span>
+</a>
+</td>
+<td style="color:#A8A8A8;">
+Collection of Bash scripting examples used to automate system administration and DevOps tasks such as file management, log analysis, process monitoring, and deployment automation.
+</td>
+</tr>
+
+<tr>
+<td>
 <a href="https://github.com/Ritesh001-Git/DSA">
 <span style="color:#D8D8D8; font-weight:700; text-shadow:0 0 4px #444;">
 Data Structure & Algorithms (DSA)
